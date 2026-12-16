@@ -1,0 +1,6 @@
+name = "doubao-nobel-llsv-legal-origin-investor-protection-corporate-finance-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
